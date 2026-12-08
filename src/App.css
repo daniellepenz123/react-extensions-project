@@ -52,7 +52,9 @@ button:hover {
   background-color: #1f2535;
   padding: 15px;
   border-radius: 15px;
-  margin-bottom: 30px;
+  max-width: 1280px;
+  box-sizing: border-box;
+  margin: 0 auto 30px;
 }
 
 .light-mode .theme-header {
@@ -82,6 +84,8 @@ button:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 
 .filter-buttons {
@@ -138,12 +142,15 @@ form button {
   flex-wrap: wrap;
   gap: 30px;
   justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 
 .card {
   border: 1px solid gray;
   padding: 15px;
   width: 28%;
+  min-height: 155px;
   display: flex;
   flex-direction: column;
   border-radius: 15px;
