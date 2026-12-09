@@ -96,11 +96,11 @@ button:hover {
 form {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
   background-color: #1f2535;
   border: 1px solid gray;
   border-radius: 15px;
-  padding: 15px;
+  padding: 20px;
   max-width: 500px;
   margin: 0 auto 20px;
 }
