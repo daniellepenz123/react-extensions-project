@@ -52,10 +52,12 @@ export default function Home() {
   function handleAddExtension(formData) {
     // creates new object w/ same properties as extension objects in data.js
     const newExtension = {
+      // Date.now() grabs current timestamp, using as id for new extension
       id: Date.now(),
       logo: "./assets/images/logo.svg",
       name: formData.name,
       description: formData.description,
+      // new extensions start as active
       isActive: true,
     };
 
