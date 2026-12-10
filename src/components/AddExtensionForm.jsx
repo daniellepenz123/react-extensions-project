@@ -13,7 +13,7 @@ function AddExtensionForm({ handleAddExtension }) {
     // destructuring grabs name & value from event.target, name is which field changed, value is what user typed
     const { name, value } = event.target;
 
-    // prev holds previous formData object, ...spread operator keeps other input values, [name] updates either input using same function
+    // prev holds previous formData object, ...spread operator keeps other input values, [name] updates property for whichever field changed
     setFormData((prev) => ({
       ...prev,
       [name]: value,

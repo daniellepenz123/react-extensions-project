@@ -13,7 +13,7 @@ body {
 
 .dark-mode {
   background-color: #08143c;
-  color: white;
+  color: #ffffff;
 }
 
 .light-mode {
@@ -23,8 +23,8 @@ body {
 
 button {
   background-color: #1f2535;
-  color: white;
-  border: 1px solid gray;
+  color: #ffffff;
+  border: 1px solid #808080;
   border-radius: 25px;
   padding: 10px 20px;
   font-size: 16px;
@@ -36,7 +36,7 @@ button:hover {
 }
 
 .light-mode button {
-  background-color: white;
+  background-color: #ffffff;
   color: #1f2535;
   border-color: #d6dbe3;
 }
@@ -58,7 +58,7 @@ button:hover {
 }
 
 .light-mode .theme-header {
-  background-color: white;
+  background-color: #ffffff;
 }
 
 .theme-header button {
@@ -98,7 +98,7 @@ form {
   flex-direction: column;
   gap: 12px;
   background-color: #1f2535;
-  border: 1px solid gray;
+  border: 1px solid #808080;
   border-radius: 15px;
   padding: 20px;
   max-width: 500px;
@@ -106,7 +106,7 @@ form {
 }
 
 .light-mode form {
-  background-color: white;
+  background-color: #ffffff;
   border-color: #d6dbe3;
 }
 
@@ -116,9 +116,9 @@ form label {
 
 form input,
 form textarea {
-  background-color: white;
+  background-color: #ffffff;
   color: #1f2535;
-  border: 1px solid gray;
+  border: 1px solid #808080;
   border-radius: 10px;
   padding: 10px;
   font-family: Arial, sans-serif;
@@ -147,7 +147,7 @@ form button {
 }
 
 .card {
-  border: 1px solid gray;
+  border: 1px solid #808080;
   padding: 15px;
   width: 28%;
   min-height: 155px;
@@ -158,7 +158,7 @@ form button {
 }
 
 .light-mode .card {
-  background-color: white;
+  background-color: #ffffff;
   border-color: #d6dbe3;
 }
 

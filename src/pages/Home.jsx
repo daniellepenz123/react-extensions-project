@@ -11,10 +11,10 @@ export default function Home() {
   // filter state variable, holds selected filter, setFilter setter function updates it, useState("all") starts w/ all extensions being displayed
   const [filter, setFilter] = useState("all");
 
-  // darkMode state variable holds boolean value for current theme, true for dark mode & false for light mode, setDarkMode setter function updates it, useState(true) starts w/ dark mode - checked w/ React Docs
+  // darkMode holds boolean value, true for dark mode & false for light mode, setDarkMode updates state, useState(true) starts w/ dark mode - checked w/ React Docs
   const [darkMode, setDarkMode] = useState(true);
 
-  // handleTheme() runs when theme button clicked, ! (logical NOT operator) reverses current darkMode boolean value & setDarkMode updates state to switch between themes - checked w/ React Docs & MDN
+  // runs when theme button clicked, ! (logical NOT operator) reverses darkMode boolean value, setDarkMode updates state - checked w/ React Docs & MDN
   function handleTheme() {
     setDarkMode(!darkMode);
   }
@@ -26,7 +26,7 @@ export default function Home() {
 
   // id holds id of extension being toggled, nextChecked holds new boolean value from Switch
   function handleToggle(id, nextChecked) {
-    // map() loops through extensions array & creates new array - checked w/ MDN, === (strict equality operator) checks that IDs are equal, ...spread operator keeps other properties unchanged while updating isActive, updating objects inside an array in state - checked w/ React Docs
+    // map() loops through extensions array & creates new array - checked w/ MDN, === (strict equality operator) checks if IDs are equal, ...spread operator keeps other properties unchanged while updating isActive - checked w/ React Docs
     const updatedExtensions = extensions.map((item) => {
       if (item.id === id) {
         return { ...item, isActive: nextChecked };
@@ -65,7 +65,7 @@ export default function Home() {
     setExtensions([...extensions, newExtension]);
   }
 
-  // checks filter state, filter() returns extensions based on isActive status, otherwise returns all remaining extensions, original data has 8 active & 4 inactive extensions, all 12 display initially when filter is "all"
+  // checks filter state, filter() returns extensions based on isActive status, otherwise returns all remaining extensions, starts w/ all 12 extensions (8 active & 4 inactive)
   function filterExtensions() {
     if (filter === "active") {
       return extensions.filter((item) => item.isActive === true);
@@ -80,12 +80,12 @@ export default function Home() {
   const filteredExtensions = filterExtensions();
 
   return (
-    // ternary operator checks darkMode, returns dark-mode className if true or light-mode if false so CSS styling changes w/ selected theme - checked React Docs
+    // ternary operator checks darkMode, uses dark-mode className if true or light-mode if false so CSS changes w/ selected theme - checked w/ React Docs
     <div className={darkMode ? "dark-mode" : "light-mode"}>
       <div className="theme-header">
         {/* duplicated logo.svg & changed SVG fill attribute for lettering to white in logo-dark.svg for readability in dark mode - checked w/ MDN */}
 
-        {/* ternary operator checks darkMode, adapted to use returned string as image src instead of displaying it as text, displays logo w/ white lettering if true or original logo w/ navy lettering if false - checked w/ React Docs */}
+        {/* ternary operator checks darkMode, uses returned string as image src, displays logo w/ white lettering if true or original logo w/ navy lettering if false - checked w/ React Docs */}
         <img
           src={
             darkMode
@@ -96,7 +96,7 @@ export default function Home() {
         />
 
         <button onClick={handleTheme}>
-          {/* ternary operators check darkMode, use returned strings for image src & alt attributes, display sun icon if true or moon icon if false & update alt text to describe which mode user can switch to - checked w/ React Docs & W3C */}
+          {/* ternary operators check darkMode, display sun icon if true or moon icon if false & update alt text w/ mode user can switch to - checked w/ React Docs & W3C */}
           <img
             src={
               darkMode
@@ -122,7 +122,7 @@ export default function Home() {
       </div>
 
       <div className="extensions-list">
-        {/* map() loops through filteredExtensions array, item represents each extension object, passes item to Card as extension prop & handleToggle and handleRemove as function props, key tracks each card using id */}
+        {/* map() loops through filteredExtensions array, item is each extension object passed to Card as extension prop, passes handleToggle & handleRemove as function props, key identifies each card by id */}
         {filteredExtensions.map((item) => (
           <Card
             key={item.id}

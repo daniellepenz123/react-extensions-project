@@ -1,7 +1,7 @@
 import Toggle from "./Toggle.jsx";
 import Button from "./Button.jsx";
 
-// destructuring extension, handleToggle & handleRemove props, extension holds individual extension object passed in from map() in Home.jsx, handleToggle holds function to update isActive, handleRemove holds function to remove extension
+// destructuring extension, handleToggle & handleRemove props, extension holds object passed in from map() in Home.jsx, handleToggle updates isActive & handleRemove removes extension
 function Card({ extension, handleToggle, handleRemove }) {
   return (
     <div className="card">
