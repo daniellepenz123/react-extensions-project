@@ -1,3 +1,4 @@
+// data from assignment, used for initial extensions state in Home.jsx
 let data = [
   {
     id: 1,
